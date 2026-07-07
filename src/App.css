@@ -1,0 +1,55 @@
+/* Import Plus Jakarta Sans */
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
+body {
+  margin: 0;
+  font-family: "Plus Jakarta Sans", sans-serif;
+
+  /* Redesigned: A premium, warm, animated mesh-like gradient */
+  background: linear-gradient(-45deg, #ffd3b6, #ffaaa5, #a8e6cf, #dcedc1);
+  background-size: 400% 400%;
+  animation: gentleGradient 15s ease infinite;
+
+  min-height: 100dvh;
+  color: #333;
+}
+
+/* Keyframes for the subtle background flow */
+@keyframes gentleGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.75) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.6) !important;
+  border-radius: 24px !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.05) !important;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #ff7043, #ec407a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 800 !important;
+  margin-bottom: 0 !important;
+}
+
+.recharts-wrapper {
+  font-family: "Plus Jakarta Sans", sans-serif !important;
+  cursor: pointer !important;
+}
+
+.ant-picker-now-btn {
+  color: #ec407a !important;
+}
