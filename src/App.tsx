@@ -267,12 +267,6 @@ const App: React.FC = () => {
                               boxShadow: "0 8px 24px rgba(0,0,0,0.12)",
                             }}
                           />
-                          <Legend
-                            verticalAlign="top"
-                            height={48}
-                            iconType="circle"
-                            wrapperStyle={{ paddingBottom: "16px" }}
-                          />
                           <ReferenceLine
                             y={50}
                             stroke="#bdbdbd"
